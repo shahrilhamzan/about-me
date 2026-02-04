@@ -1,6 +1,6 @@
 <div align="center"><img src="https://raw.githubusercontent.com/saedyousef/StandWithPalestine/main/badges/flat/IStandWithPalestine.svg" alt=""/></div>
 
-<p  align="center">Ethnicity: Malay mixed with Thai, Chinese, and Indonesia.</p>
+<p  align="center">Ethnicity: Malay mixed with Thai, Chinese, Javanese, and Indonesia.</p>
 <h1 align="center">
 
 Hi, I'm Shahril Hamzan, from Malaysia.
